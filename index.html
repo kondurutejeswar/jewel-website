@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewellery Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+</head>
+
+<body>
+
+    <div class="jewel_site">
+        <!-- Hero Section -->
+        <!-- Top navbar -->
+        <nav class="navbar"> <!-- Left side -->
+            <div class="nav_section">
+                <ul>
+                    <li><a href="#"><i class="uil uil-map-marker"></i></a></li>
+                    <li><a href="#"><i class="uil uil-calendar"></i></a></li>
+                    <li><a href="#"><i class="uil uil-star"></i></i>Reviews</a></li>
+                </ul>
+            </div>
+
+            <!-- Center logo -->
+            <div class="nav_logo">
+                <a href="#" class="nav_logo_text">AURORA GEMS</a>
+            </div>
+
+            <!-- Right side -->
+            <div class="nav_section">
+                <ul>
+                    <li><a href="#">about</a></li>
+                    <li><a href="#"><i class="uil uil-heart"></i> </a></li>
+                    <li><a href="#"><i class="uil uil-search-alt"></i> </a></li>
+                    <li><a href="#"><i class="uil uil-user"></i> </a></li>
+                    <li><a href="#"><i class="uil uil-shopping-bag"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- navbar secondary -->
+        <div class="nav_secondary">
+            <ul>
+                <li><a href="#">SHOP</a></li>
+                <li><a href="#">COLLECTIONS</a></li>
+                <li><a href="#">ENGAGEMENT</a></li>
+                <li><a href="#">GIFTING</a></li>
+                <li><a href="#">CUSTOMIZE</a></li>
+            </ul>
+        </div>
+
+        <!-- Default page >> Shop -->
+        <section class="default_section">
+            <div class="default_head">
+                <p>Products</p>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+
+        <section class="filter_bar"> <!--Filter Options-->
+            <div class="filtersection">
+                <a href="#" class="filter_link"> <i class="uil uil-filter"></i> Filter</a>
+            </div>
+            <aside class="sidebar" id="sidebar">
+                <nav class="filter_options">
+                    <div class="filter_container">
+                        <form>
+                            <ul class="filter_types">
+                                <li class="price"><label>Price </label>
+                                    <a href="#"><i class="uil uil-angle-down"></i></a>
+                                    <br>
+                                </li>
+                                <ul class="price_range">
+                                    <li class="range is-hidden">
+                                        <input type="range">
+                                        <input type="number" min="50000" max="299999" name="price" placeholder="$">
+                                    </li>
+                                </ul>
+                                <li>
+                                    <label for="shape">Shape</label>
+                                    <a href="#"> <a href="#"><i class="uil uil-angle-down"></i></a>
+                                </li>
+                                <ul class="shape_list">
+                                    <li class="shape_options" hidden>
+                                        <input type="checkbox" name="option2" value="HTML" class="shape_chart">Round<br>
+                                        <input type="checkbox" name="option2" value="HTML" class="shape_chart">Mix<br>
+                                        <input type="checkbox" name="option2" value="HTML" class="shape_chart">Heart<br>
+                                        <input type="checkbox" name="option2" value="HTML"
+                                            class="shape_chart">Emerald<br>
+                                        <input type="checkbox" name="option2" value="HTML" class="shape_chart">Oval<br>
+                                        <input type="checkbox" name="option2" value="HTML" class="shape_chart">Pear<br>
+                                        <input type="checkbox" name="option2" value="HTML"
+                                            class="shape_chart">Cushion<br>
+                                    </li>
+                                </ul>
+                                <ul class="Band_type">
+                                    <li>
+                                        <label for="shape">Band Type</label>
+                                        <a href="#"> <a href="#"><i class="uil uil-angle-down"></i></a>
+                                    </li>
+                                    <li class="band_list" hidden>
+                                        <input type="checkbox" name="option2" value="HTML" class="shape_chart">Plain
+                                        Band<br>
+                                        <input type="checkbox" name="option2" value="HTML" class="shape_chart">Studded
+                                        Band<br>
+                                    </li>
+                                </ul>
+                            </ul>
+                        </form>
+                    </div>
+                </nav>
+            </aside>
+        </section>
+
+        <section class="jewel_section" id="jewel_section">
+            <div class="item_gallery">
+                <img src="Images/img1.jpeg" alt="gold_bangle" class="items">
+                <img src="Images/img2.jpeg" alt="Necklace" class="items">
+                <img src="Images/img3.jpeg" alt="Earrings" class="items">
+                <img src="Images/img4.jpeg" alt="Bangle" class="items">
+                <img src="Images/img5.jpeg" alt="Bangle" class="items">
+                <img src="Images/img6.jpeg" alt="Bangle" class="items">
+                <img src="Images/img7.jpeg" alt="Earrings" class="items">
+                <img src="Images/img8.jpeg" alt="Bracelete" class="items">
+                <img src="Images/img9.jpeg" alt="Earrings" class="items">
+                <img src="Images/img10.jpeg" alt="Bracelete" class="items">
+                <img src="Images/img11.jpeg" alt="Chain" class="items">
+                <img src="Images/img12.jpeg" alt="Necklace" class="items">
+
+            </div>
+        </section>
+
+        <section class="contact">
+            <div class="contact_head">
+                <h2>Contact Us</h2>
+            </div>
+
+            <div class="contact_description">
+                <p class="description">Contact us for <b>pre-booking</b></p>
+            </div>
+
+            <form class="contact_form">
+                <label for="Phone">Contact:
+                    <input type="tel" name="phonenumber" placeholder="your-contact">
+                </label><br>
+                <label for="name">Name:
+                    <input type="text" id="name" name="name" placeholder="your-name">
+                </label><br>
+                <label for="time">Time:
+                    <input type="datetime-local" name="date" title="enter your expected delivery date">
+                </label><br>
+                <input type="submit">
+            </form>
+        </section>
+
+        <section class="footer_section">
+            <div class="footer_content">
+                All rights reserved @copyright 2026.
+            </div>
+            <div class="footer_brand">
+                AURORA GEMS
+            </div>
+            <div class="footer_contact">
+                <a href="#">Email us for more details <i class="uil uil-envelope"></i></a>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
